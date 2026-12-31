@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+<defs>
+ <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#1e655f"/><stop offset=".45" stop-color="#a8fbe6"/><stop offset="1" stop-color="#329478"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#2b8174"/><stop offset=".5" stop-color="#133332"/><stop offset=".51" stop-color="#287763"/><stop offset="1" stop-color="#143832"/></linearGradient>
+ <linearGradient id="face" x1=".1" y1=".8" x2=".9" y2=".2"><stop stop-color="#174338"/><stop offset=".5" stop-color="#19322f"/><stop offset="1" stop-color="#357762"/></linearGradient>
+ <linearGradient id="bar" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#158b75"/><stop offset="1" stop-color="#87fbd3"/></linearGradient>
+ <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0L48 24M48 0L0 24" stroke="#99fedd" stroke-opacity=".14" stroke-width=".7"/></pattern>
+ <g id="layer">
+  <path d="M90 140v11q0 6 8 10l130 65q12 6 24 0l130-65q8-4 8-10v-11" fill="url(#side)" stroke="url(#edge)"/>
+  <path id="top" d="M98 130l130-65q12-6 24 0l130 65q16 8 0 16l-130 65q-12 6-24 0L98 146q-16-8 0-16Z" stroke="url(#edge)" stroke-width="1.4" fill="url(#face)"/>
+  <path d="M98 130l130-65q12-6 24 0l130 65q16 8 0 16l-130 65q-12 6-24 0L98 146q-16-8 0-16Z" fill="url(#grid)"/>
+ </g>
+ <g id="candle"><path d="M0 -52V14" stroke="#9ffcdf" stroke-width="2.5" stroke-linecap="round"/><path d="M-10 -35L0 -40L10 -35V0L0 5L-10 0Z" fill="url(#bar)" stroke="#a7ffe3"/><path d="M0 -30L10 -35V0L0 5" fill="#178b74"/><path d="M-10 -35L0 -40L10 -35L0 -30Z" fill="#b8ffe8"/></g>
+</defs>
+<path d="M6 180L240 63L475 180L240 298Z" fill="url(#grid)"/>
+<g stroke="#50bd9c" stroke-dasharray="3 6" opacity=".7"><path d="M9 120L213 222M280 215L465 122M7 217L177 132M290 120L475 213M80 84V216M403 110V265"/></g>
+<g stroke="#75f0c1" fill="#1b4539"><circle cx="80" cy="155" r="4"/><circle cx="403" cy="153" r="4"/><circle cx="403" cy="177" r="3"/><circle cx="127" cy="216" r="3"/></g>
+<use href="#layer" y="65" opacity=".45"/><use href="#layer" y="31" opacity=".8"/><use href="#layer" y="-4"/>
+<g transform="translate(167 139)"><use href="#candle"/><use href="#candle" transform="translate(36 -25) scale(1 1.24)"/><use href="#candle" transform="translate(72 3) scale(1 .8)"/><use href="#candle" transform="translate(108 -16) scale(1 1.7)"/><use href="#candle" transform="translate(144 -37) scale(1 1.5)"/></g>
+<g fill="#b1ffe6"><circle cx="195" cy="178" r="2"/><circle cx="209" cy="185" r="2"/><circle cx="223" cy="192" r="2"/></g>
+</svg>

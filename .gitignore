@@ -1,0 +1,50 @@
+# Local environments, installed packages and build output
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+*.tsbuildinfo
+
+# Test outputs and caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+test-results/
+playwright-report/
+coverage/
+.coverage
+
+# Market snapshots, catalogs and provider caches
+data/
+datasets/
+artifacts/
+yf-cache/
+*.csv
+*.parquet
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Training checkpoints, serialized scalers and experiment outputs
+checkpoints/
+experiments/
+runs/
+results/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.safetensors
+results.json
+metrics.json
+history.json
+*.log
+
+# Local settings
+.env*
+.DS_Store
